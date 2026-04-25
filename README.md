@@ -5,7 +5,7 @@
 # 🌾 Livestock Smart Advisor
 ### *Mshauri wako wa mifugo — Your always-available farm companion*
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-AI%20Studio-4A7C59?style=for-the-badge&logo=google&logoColor=white)](https://ai.studio/apps/f7660125-ed20-465f-8f77-b4833686adc3)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-AI%20Studio-4A7C59?style=for-the-badge&logo=google&logoColor=white)](https://hyperion-agri-tech-1i2r.vercel.app/)
 [![Built With](https://img.shields.io/badge/Built%20With-Gemini%20AI-D4A017?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
 [![Language](https://img.shields.io/badge/Languages-English%20%7C%20Swahili-5C3D1E?style=for-the-badge)](/)
 [![License](https://img.shields.io/badge/License-MIT-2D5016?style=for-the-badge)](LICENSE)
