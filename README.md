@@ -12,7 +12,7 @@
 
 **An AI-powered conversational advisory platform that gives small-scale livestock farmers in East Africa instant, expert-level guidance on animal health, feeding, and productivity — in both English and Swahili.**
 
-[🚀 Try Live Demo](https://ai.studio/apps/f7660125-ed20-465f-8f77-b4833686adc3) · [📖 Read the Docs](#-how-to-use) · [🐛 Report a Bug](../../issues) · [💡 Request Feature](../../issues)
+[🚀 Try Live Demo](https://hyperion-agri-tech-1i2r.vercel.app/) · [📖 Read the Docs](#-how-to-use) · [🐛 Report a Bug](../../issues) · [💡 Request Feature](../../issues)
 
 </div>
 
@@ -472,6 +472,6 @@ You are free to use, modify, and distribute this project. If you build on this f
 
 *Livestock Smart Advisor — Mshauri wako wa mifugo*
 
-[🚀 Try Live Demo](https://ai.studio/apps/f7660125-ed20-465f-8f77-b4833686adc3) · [⭐ Star this repo](../../stargazers) · [🐛 Report a Bug](../../issues)
+[🚀 Try Live Demo](https://hyperion-agri-tech-1i2r.vercel.app/) · [⭐ Star this repo](../../stargazers) · [🐛 Report a Bug](../../issues)
 
 </div>
